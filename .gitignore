@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# 用户本地配置与运行产物（含个人库路径与下载记录，绝不提交）
+endnote_pipeline/config.json
+endnote_pipeline/runs/
+endnote_pipeline/endnote-import/
+endnote_pipeline/si-archive/
+
+# SCIDownload 运行产物
+scidownload/SCIDownload-out/
+scidownload/papers/
+scidownload/PDFs/
+scidownload/SupportingInformation/
+scidownload/run.log
+scidownload/manifest.jsonl
+*.finddoi-cache.json
+*.part
+*.crdownload
+
+# 浏览器专用 profile / 凭据类文件，绝不提交
+browser-profile/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+Cookies
+Cookies-journal
+Login Data
+Login Data-journal
+Web Data
+Web Data-journal
+
+# 系统
+.DS_Store
+Thumbs.db
